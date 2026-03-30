@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+torch>=2.1
+opencv-python>=4.8
+
+# Optional: preferred face detection backend for rPPG (falls back to OpenCV Haar without this)
+mediapipe>=0.10
